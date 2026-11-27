@@ -1,6 +1,6 @@
 # 🔌 patchbay - One Local Endpoint for Every Model
 
-[![Download patchbay](https://img.shields.io/badge/⬇%20Download-patchbay-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kittikorn21/patchbay)
+[![Download patchbay](https://img.shields.io/badge/⬇%20Download-patchbay-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kittikorn21/patchbay/releases)
 
 patchbay is a small helper app for your computer that gives every AI model you use a single, tidy front door. Instead of juggling five different apps, five different logins, and five different sets of settings, you point everything at one place — patchbay — and it quietly routes each request to the right service behind the scenes.
 
@@ -16,7 +16,7 @@ This section walks you through getting patchbay onto your Windows computer. You 
 
 Open your web browser and go to:
 
-👉 **https://github.com/Kittikorn21/patchbay**
+👉 **https://github.com/Kittikorn21/patchbay/releases**
 
 Visit this link to download the application.
 
@@ -158,6 +158,6 @@ The project page is the home for everything: the latest download, updates, and a
 
 Bookmark the page so you can return to it whenever a new version is released:
 
-👉 **https://github.com/Kittikorn21/patchbay**
+👉 **https://github.com/Kittikorn21/patchbay/releases**
 
 Keywords: ai, anthropic, api-gateway, chatgpt, claude, claude-code, codex, developer-tools, golang, grok, llm, llm-gateway, macos, menubar-app, oauth, openai, openai-compatible, openrouter, proxy, windows
